@@ -6524,11 +6524,14 @@ Message to minors: Please get the permission of your parent or guardian before p
                 }
             },
             "navbarDoc": {
-                "slug": "global-header",
+                "id": "GlobalModules/global-header",
+                "collection": "GlobalModules",
                 "fields": {
+                    "internal": {
+                        "title": "Sitewide Header"
+                    },
                     "advanced": {
                         "stringsForTranslations": {
-                            "time": 1765238889044,
                             "version": "lexical-0.31.2",
                             "blocks": [{
                                 "type": "paragraph",
@@ -6536,172 +6539,169 @@ Message to minors: Please get the permission of your parent or guardian before p
                                     "text": "Nagasaki"
                                 }
                             }, {
-                                "type": "paragraph",
                                 "data": {
                                     "text": "Community Ambassador Activations"
-                                }
+                                },
+                                "type": "paragraph"
                             }, {
-                                "type": "paragraph",
                                 "data": {
                                     "text": "Community Leader Activations"
-                                }
+                                },
+                                "type": "paragraph"
                             }, {
-                                "type": "paragraph",
                                 "data": {
                                     "text": "Popular Parks"
-                                }
+                                },
+                                "type": "paragraph"
                             }, {
-                                "type": "paragraph",
                                 "data": {
                                     "text": "Days"
-                                }
+                                },
+                                "type": "paragraph"
                             }, {
                                 "type": "paragraph",
                                 "data": {
                                     "text": "Hours"
                                 }
                             }, {
-                                "type": "paragraph",
                                 "data": {
                                     "text": "Minutes"
-                                }
+                                },
+                                "type": "paragraph"
                             }, {
                                 "type": "paragraph",
                                 "data": {
                                     "text": "Seconds"
                                 }
-                            }]
+                            }],
+                            "time": 1765238889044
                         }
-                    },
-                    "internal": {
-                        "title": "Sitewide Header"
                     },
                     "content": {
                         "modules": [{
+                            "links": [{
+                                "userFeatureId": "EVENTS",
+                                "url": "/gotour",
+                                "subLinks": [],
+                                "label": "GO Tour",
+                                "testId": "navbar-item.link-gotour",
+                                "_arrayKey": "ChbGnQ"
+                            }, {
+                                "testId": "navbar-item.link-news",
+                                "label": "News",
+                                "url": "/news",
+                                "subLinks": [],
+                                "_arrayKey": "Uu2Sqr"
+                            }, {
+                                "label": "Seasons ",
+                                "url": "/seasons",
+                                "testId": "navbar-item.link-seasons",
+                                "_arrayKey": "kGzxzr"
+                            }, {
+                                "userFeatureId": "",
+                                "subLinks": [{
+                                    "url": "/events",
+                                    "label": "All Events",
+                                    "testId": "navbar-item.link-all-events",
+                                    "_arrayKey": "gkMhE4"
+                                }, {
+                                    "url": "/featured-in-person-events",
+                                    "label": "Featured In-Person Events",
+                                    "testId": "navbar-item.link-featured-in-person-events",
+                                    "userFeatureId": "EVENTS",
+                                    "_arrayKey": "tsahv9"
+                                }],
+                                "url": "/events",
+                                "label": "Events ",
+                                "testId": "navbar-item.link-events",
+                                "_arrayKey": "hWC9rq"
+                            }, {
+                                "label": "Map",
+                                "url": "/map",
+                                "testId": "navbar-item.link-gamemap",
+                                "subLinks": [],
+                                "_arrayKey": "J94YG2"
+                            }, {
+                                "url": "/find-your-community",
+                                "label": "Community",
+                                "testId": "navbar-item.link-community-map",
+                                "userFeatureId": "COMMUNITY_DAY_MAP",
+                                "_arrayKey": "jwAD7c"
+                            }, {
+                                "testId": "navbar-item.link-leaderboard",
+                                "url": "/leaderboard",
+                                "label": "Leaderboard",
+                                "_arrayKey": "1SzIVe"
+                            }, {
+                                "testId": "navbar-item.link-shop",
+                                "url": "/store",
+                                "subLinks": [{
+                                    "isLinkToWebStore": true,
+                                    "testId": "navbar-item.link-webstore",
+                                    "userFeatureId": "WEB_STORE",
+                                    "url": "/store",
+                                    "label": "Web Store",
+                                    "_arrayKey": "IuKGy7"
+                                }, {
+                                    "label": "In-Person Tickets",
+                                    "testId": "navbar-item.link-event_tickets",
+                                    "url": "/tickets",
+                                    "userFeatureId": "WEB_STORE",
+                                    "isLinkToWebStore": true,
+                                    "_arrayKey": "kS5Mvo"
+                                }, {
+                                    "url": "/code-redemption",
+                                    "label": "Code Redemption",
+                                    "isLinkToWebStore": true,
+                                    "testId": "navbar-item.link-code_redemption",
+                                    "userFeatureId": "",
+                                    "_arrayKey": "ax7im3"
+                                }, {
+                                    "url": "/reward-road",
+                                    "isLinkToWebStore": false,
+                                    "label": "Reward Road",
+                                    "testId": "navbar-item.link-reward_road",
+                                    "userFeatureId": "WEB_STORE",
+                                    "_arrayKey": "Os6d2G"
+                                }],
+                                "label": "Shop",
+                                "isLinkToWebStore": false,
+                                "userFeatureId": "",
+                                "_arrayKey": "sgp6WB"
+                            }],
                             "properties": {
                                 "webFusionImplementation": true,
                                 "forceWebFusionImplementation": true
                             },
                             "_type": "GlobalHeader",
                             "id": "navbar",
-                            "links": [{
-                                "subLinks": [],
-                                "url": "/gowildarea",
-                                "testId": "navbar-item.link-gowildarea",
-                                "label": "GO Wild Area",
-                                "userFeatureId": "EVENTS",
-                                "_arrayKey": "ChbGnQ"
-                            }, {
-                                "subLinks": [],
-                                "testId": "navbar-item.link-news",
-                                "url": "/news",
-                                "label": "News",
-                                "_arrayKey": "Uu2Sqr"
-                            }, {
-                                "url": "/seasons",
-                                "label": "Seasons ",
-                                "testId": "navbar-item.link-seasons",
-                                "_arrayKey": "kGzxzr"
-                            }, {
-                                "url": "/events",
-                                "subLinks": [{
-                                    "url": "/events",
-                                    "testId": "navbar-item.link-all-events",
-                                    "label": "All Events",
-                                    "_arrayKey": "gkMhE4"
-                                }, {
-                                    "userFeatureId": "EVENTS",
-                                    "testId": "navbar-item.link-featured-in-person-events",
-                                    "label": "Featured In-Person Events",
-                                    "url": "/featured-in-person-events",
-                                    "_arrayKey": "tsahv9"
-                                }],
-                                "testId": "navbar-item.link-events",
-                                "label": "Events ",
-                                "userFeatureId": "",
-                                "_arrayKey": "hWC9rq"
-                            }, {
-                                "testId": "navbar-item.link-gamemap",
-                                "label": "Map",
-                                "url": "/map",
-                                "subLinks": [],
-                                "_arrayKey": "J94YG2"
-                            }, {
-                                "url": "/find-your-community",
-                                "label": "Community",
-                                "userFeatureId": "COMMUNITY_DAY_MAP",
-                                "testId": "navbar-item.link-community-map",
-                                "_arrayKey": "jwAD7c"
-                            }, {
-                                "url": "/leaderboard",
-                                "testId": "navbar-item.link-leaderboard",
-                                "label": "Leaderboard",
-                                "_arrayKey": "1SzIVe"
-                            }, {
-                                "isLinkToWebStore": false,
-                                "testId": "navbar-item.link-shop",
-                                "label": "Shop",
-                                "userFeatureId": "",
-                                "subLinks": [{
-                                    "userFeatureId": "WEB_STORE",
-                                    "url": "/store",
-                                    "isLinkToWebStore": true,
-                                    "testId": "navbar-item.link-webstore",
-                                    "label": "Web Store",
-                                    "_arrayKey": "IuKGy7"
-                                }, {
-                                    "url": "/tickets",
-                                    "isLinkToWebStore": true,
-                                    "testId": "navbar-item.link-event_tickets",
-                                    "label": "In-Person Tickets",
-                                    "userFeatureId": "WEB_STORE",
-                                    "_arrayKey": "kS5Mvo"
-                                }, {
-                                    "isLinkToWebStore": true,
-                                    "testId": "navbar-item.link-code_redemption",
-                                    "userFeatureId": "",
-                                    "url": "/code-redemption",
-                                    "label": "Code Redemption",
-                                    "_arrayKey": "ax7im3"
-                                }, {
-                                    "testId": "navbar-item.link-reward_road",
-                                    "label": "Reward Road",
-                                    "isLinkToWebStore": false,
-                                    "url": "/reward-road",
-                                    "userFeatureId": "WEB_STORE",
-                                    "_arrayKey": "Os6d2G"
-                                }],
-                                "url": "/store",
-                                "_arrayKey": "sgp6WB"
-                            }],
                             "_arrayKey": "BjYEEc"
                         }]
                     }
                 },
-                "id": "GlobalModules/global-header",
-                "collection": "GlobalModules",
+                "slug": "global-header",
                 "sys": {
-                    "createdBy": "michael.ngo@blinkk.com",
-                    "publishedBy": "alancastillo@nianticlabs.com",
-                    "locales": ["de", "en", "es", "es_MX", "fr", "hi", "id", "it", "ja", "ko", "pl", "pt_BR", "ru", "th", "tr", "zh_Hant"],
-                    "firstPublishedAt": 1736775753300,
                     "publishingLocked": {
-                        "reason": "Testing a mechanism for webstore",
-                        "lockedBy": "jeremyhernandez@nianticlabs.com",
                         "lockedAt": 1793124245666,
-                        "until": 1793692800000
+                        "reason": "Testing a mechanism for webstore",
+                        "until": 1793692800000,
+                        "lockedBy": "jeremyhernandez@nianticlabs.com"
                     },
+                    "createdBy": "michael.ngo@blinkk.com",
+                    "modifiedBy": "andres@blinkk.com",
+                    "locales": ["de", "en", "es", "es_MX", "fr", "hi", "id", "it", "ja", "ko", "pl", "pt_BR", "ru", "th", "tr", "zh_Hant"],
+                    "publishedBy": "andres@blinkk.com",
                     "firstPublishedBy": "michael.ngo@blinkk.com",
-                    "modifiedBy": "alancastillo@nianticlabs.com",
-                    "l10nSheet": {
-                        "spreadsheetId": "1YHX5xMcbdVnItfAeykAC4V6VaHLUac_r6qpM8m5ypy4",
-                        "gid": 0,
-                        "linkedAt": 1740599542489,
-                        "linkedBy": "jeremydw@blinkk.com"
-                    },
                     "createdAt": 1736771584740,
-                    "publishedAt": 1796239857151,
-                    "modifiedAt": 1796239857151
+                    "l10nSheet": {
+                        "gid": 0,
+                        "spreadsheetId": "1YHX5xMcbdVnItfAeykAC4V6VaHLUac_r6qpM8m5ypy4",
+                        "linkedBy": "jeremydw@blinkk.com",
+                        "linkedAt": 1740599542489
+                    },
+                    "firstPublishedAt": 1736775753300,
+                    "publishedAt": 1796258005761,
+                    "modifiedAt": 1796258005761
                 }
             },
             "navbarTranslations": {
@@ -6872,16 +6872,16 @@ Message to minors: Please get the permission of your parent or guardian before p
                     "ja": "人気の公園",
                     "id": "Taman Populer",
                     "zh_Hant": "熱門公園",
-                    "de": "Beliebte Parks",
-                    "ru": "Известные парки",
-                    "es_MX": "Parques populares",
-                    "it": "Parchi famosi",
-                    "pt_BR": "Parques populares",
-                    "fr": "Parcs populaires",
-                    "pl": "Popularne parki",
-                    "es": "Parques populares",
-                    "tr": "Popüler Parklar",
-                    "tags": ["GlobalModules", "GlobalModules/global-header", "GlobalModules/rachel-test", "MigratedNews", "Pages/find-your-community", "Pages"]
+                    "tags": ["GlobalModules", "GlobalModules/global-header", "GlobalModules/rachel-test", "MigratedNews", "Pages/find-your-community", "Pages"],
+                    "de": "",
+                    "ru": "",
+                    "es_MX": "",
+                    "it": "",
+                    "pt_BR": "",
+                    "fr": "",
+                    "pl": "",
+                    "es": "",
+                    "tr": ""
                 },
                 "2a5d6a5fc0ca36dfdff664f0caee36c0fc0b9130": {
                     "de": "Über das GO Fest 2025",
@@ -7087,16 +7087,16 @@ Message to minors: Please get the permission of your parent or guardian before p
                     "ja": "「コミュニティリーダー」参加",
                     "id": "Aktivasi Community Leader",
                     "zh_Hant": "社群領袖聚會",
-                    "de": "Community-Leader-Meetups",
-                    "ru": "Встречи лидеров сообщества",
-                    "es_MX": "Encuentros de líderes de la comunidad",
-                    "it": "Incontri dei Leader della community",
-                    "pt_BR": "Ativações de Líderes da Comunidade",
-                    "fr": "Rencontres des Leaders de Communauté",
-                    "pl": "Aktywacje liderów społeczności",
-                    "es": "Activaciones de líderes de la comunidad",
-                    "tr": "Topluluk Lideri Etkinleştirmeleri",
-                    "tags": ["GlobalModules", "GlobalModules/global-header", "GlobalModules/rachel-test", "MigratedNews", "Pages/find-your-community", "Pages"]
+                    "tags": ["GlobalModules", "GlobalModules/global-header", "GlobalModules/rachel-test", "MigratedNews", "Pages/find-your-community", "Pages"],
+                    "de": "",
+                    "ru": "",
+                    "es_MX": "",
+                    "it": "",
+                    "pt_BR": "",
+                    "fr": "",
+                    "pl": "",
+                    "es": "",
+                    "tr": ""
                 },
                 "73e0187909731ed4d03103963fb0f3adc34b9136": {
                     "de": "Community Day-Karte",
@@ -7118,8 +7118,8 @@ Message to minors: Please get the permission of your parent or guardian before p
                     "zh_hant": "社群日地圖",
                     "es_MX": "Mappa del Community Day",
                     "pl": "Mapa na Dzień Społeczności",
-                    "hi": "कम्युनिटी डे मैप",
-                    "tags": ["GlobalModules", "GlobalModules/global-header", "GlobalModules/global-footer", "GlobalModules/rachel-test", "MigratedNews", "Pages/find-your-community", "Pages"]
+                    "tags": ["GlobalModules", "GlobalModules/global-header", "GlobalModules/global-footer", "GlobalModules/rachel-test", "MigratedNews", "Pages/find-your-community", "Pages"],
+                    "hi": ""
                 },
                 "7569e04f1d6451a23b862e17ef37c58a47ce65ef": {
                     "en": "Web Store",
@@ -7352,14 +7352,14 @@ Message to minors: Please get the permission of your parent or guardian before p
                     "en": "Event Gameplay",
                     "pl": "Rozgrywka podczas wydarzenia",
                     "de": "Event-Gameplay",
-                    "ru": "Игровой процесс события",
-                    "th": "นูเมรา",
-                    "ja": "イベント内容",
-                    "es_MX": "Juego del evento",
-                    "fr": "Gameplay de l’événement",
-                    "zh_Hant": "活動遊玩內容",
-                    "tr": "Etkinlikteki Oyunlar",
-                    "tags": ["GOFest2026Pages/tokyo--tickets", "GOFest2026Pages", "GOFest2026Pages/tokyo", "GOFest2026Pages/tokyo--plan-your-trip", "GOFest2026Pages/chicago", "GOFest2026Pages/chicago--gameplay", "GOFest2026Pages/chicago--in-person-experiences", "GOFest2026Pages/chicago--plan-your-trip", "GOFest2026Pages/chicago--tickets", "GOFest2026Pages/copenhagen", "GOFest2026Pages/copenhagen--gameplay", "GOFest2026Pages/copenhagen--in-person-experiences", "GOFest2026Pages/copenhagen--plan-your-trip", "GOFest2026Pages/copenhagen--tickets", "GOFest2026Pages/tokyo--gameplay", "GOFest2026Pages/tokyo--in-person-experiences", "GlobalModules", "GlobalModules/global-header", "GlobalModules/rachel-test", "GOWildArea2026Pages/sendai", "MigratedNews", "GOWildArea2026Pages", "GOWildArea2026Pages/sendai--tickets", "GOWildArea2026Pages/sendai--faq", "GOWildArea2026Pages/sendai--experiences", "GOWildArea2026Pages/sendai--gameplay", "GOWildArea2026Pages/mexico-city", "GOWildArea2026Pages/mexico-city--gameplay", "GOWildArea2026Pages/mexico-city--experiences", "GOWildArea2026Pages/mexico-city--faq", "GOWildArea2026Pages/mexico-city--tickets", "GOWildAreaPages/mexico-city--tickets", "GOWildAreaPages/mexico-city", "GOWildAreaPages/mexico-city--gameplay", "GOWildAreaPages/mexico-city--faq", "GOWildAreaPages/mexico-city--experiences", "GOWildAreaPages/sendai", "GOWildAreaPages/sendai--tickets", "GOWildAreaPages/sendai--gameplay", "GOWildAreaPages/sendai--experiences", "GOWildAreaPages/sendai--faq", "GOWildAreaPages", "GOWildAreaPages/test-additional-strings", "GOTour2027Pages", "GOTour2027Pages/losangeles", "GOTour2027Pages/kaohsiung", "GOTour2027Pages/losangeles--gameplay", "GOTour2027Pages/kaohsiung--gameplay", "GOTour2027Pages/losangeles--experiences", "GOTour2027Pages/kaohsiung--experiences", "GOTour2027Pages/losangeles--tickets", "GOTour2027Pages/kaohsiung--tickets", "GOTour2027Pages/losangeles--ultra-night", "GOTour2027Pages/kaohsiung--ultra-night", "GOTour2027Pages/kaohsiung--faq", "GOTour2027Pages/losangeles--faq", "GOTour2026Pages", "GOTour2026Pages/losangeles", "GOTour2026Pages/losangeles--gameplay", "GOTour2026Pages/losangeles--experiences", "GOTour2026Pages/losangeles--faq", "GOTour2026Pages/losangeles--tickets", "GOTour2026Pages/losangeles--ultra-night", "GOTour2026Pages/kaohsiung", "GOTour2026Pages/kaohsiung--gameplay", "GOTour2026Pages/kaohsiung--experiences", "GOTour2026Pages/kaohsiung--faq", "GOTour2026Pages/kaohsiung--tickets", "GOTour2026Pages/kaohsiung--ultra-night"]
+                    "tags": ["GOFest2026Pages/tokyo--tickets", "GOFest2026Pages", "GOFest2026Pages/tokyo", "GOFest2026Pages/tokyo--plan-your-trip", "GOFest2026Pages/chicago", "GOFest2026Pages/chicago--gameplay", "GOFest2026Pages/chicago--in-person-experiences", "GOFest2026Pages/chicago--plan-your-trip", "GOFest2026Pages/chicago--tickets", "GOFest2026Pages/copenhagen", "GOFest2026Pages/copenhagen--gameplay", "GOFest2026Pages/copenhagen--in-person-experiences", "GOFest2026Pages/copenhagen--plan-your-trip", "GOFest2026Pages/copenhagen--tickets", "GOFest2026Pages/tokyo--gameplay", "GOFest2026Pages/tokyo--in-person-experiences", "GlobalModules", "GlobalModules/global-header", "GlobalModules/rachel-test", "GOWildArea2026Pages/sendai", "MigratedNews", "GOWildArea2026Pages", "GOWildArea2026Pages/sendai--tickets", "GOWildArea2026Pages/sendai--faq", "GOWildArea2026Pages/sendai--experiences", "GOWildArea2026Pages/sendai--gameplay", "GOWildArea2026Pages/mexico-city", "GOWildArea2026Pages/mexico-city--gameplay", "GOWildArea2026Pages/mexico-city--experiences", "GOWildArea2026Pages/mexico-city--faq", "GOWildArea2026Pages/mexico-city--tickets", "GOWildAreaPages/mexico-city--tickets", "GOWildAreaPages/mexico-city", "GOWildAreaPages/mexico-city--gameplay", "GOWildAreaPages/mexico-city--faq", "GOWildAreaPages/mexico-city--experiences", "GOWildAreaPages/sendai", "GOWildAreaPages/sendai--tickets", "GOWildAreaPages/sendai--gameplay", "GOWildAreaPages/sendai--experiences", "GOWildAreaPages/sendai--faq", "GOWildAreaPages", "GOWildAreaPages/test-additional-strings", "GOTour2027Pages", "GOTour2027Pages/losangeles", "GOTour2027Pages/kaohsiung", "GOTour2027Pages/losangeles--gameplay", "GOTour2027Pages/kaohsiung--gameplay", "GOTour2027Pages/losangeles--experiences", "GOTour2027Pages/kaohsiung--experiences", "GOTour2027Pages/losangeles--tickets", "GOTour2027Pages/kaohsiung--tickets", "GOTour2027Pages/losangeles--ultra-night", "GOTour2027Pages/kaohsiung--ultra-night", "GOTour2027Pages/kaohsiung--faq", "GOTour2027Pages/losangeles--faq", "GOTour2026Pages", "GOTour2026Pages/losangeles", "GOTour2026Pages/losangeles--gameplay", "GOTour2026Pages/losangeles--experiences", "GOTour2026Pages/losangeles--faq", "GOTour2026Pages/losangeles--tickets", "GOTour2026Pages/losangeles--ultra-night", "GOTour2026Pages/kaohsiung", "GOTour2026Pages/kaohsiung--gameplay", "GOTour2026Pages/kaohsiung--experiences", "GOTour2026Pages/kaohsiung--faq", "GOTour2026Pages/kaohsiung--tickets", "GOTour2026Pages/kaohsiung--ultra-night"],
+                    "ru": "",
+                    "th": "เกมเพลย์เฉพาะอีเวนต์",
+                    "ja": "イベントのゲームプレイ",
+                    "es_MX": "Experiencia de juego del evento",
+                    "fr": "Contenu de l’événement",
+                    "zh_Hant": "現場活動",
+                    "tr": "Etkinlik Oyun Deneyimi"
                 },
                 "c5497bca58468ae64aed6c0fd921109217988db3": {
                     "hi": "इवेंट",
@@ -7500,15 +7500,15 @@ Message to minors: Please get the permission of your parent or guardian before p
                     "es": "Comprar entradas",
                     "fr": "Achetez des billets",
                     "ja": "チケットを購入",
-                    "de": "Tickets kaufen",
-                    "ru": "Купить билеты",
-                    "es_MX": "Comprar entradas",
-                    "it": "Acquistate i biglietti",
-                    "tr": "Bilet Alın",
-                    "ko": "티켓 구매하기",
-                    "id": "BELI TIKET",
-                    "zh_Hant": "立即購票",
-                    "tags": ["GOFest2026Pages/index", "GOFest2026Pages/chicago--gameplay", "GOFest2026Pages/copenhagen--gameplay", "GOFest2026Pages/development-phase-1", "GOFest2026Pages/global-new-2", "GOFest2026Pages/tokyo--gameplay", "GOFest2026Pages/tokyo--in-person-experiences", "GlobalModules", "GlobalModules/global-header", "GlobalModules/rachel-test", "GOFest2026Pages", "GOFest2026Pages/global", "GOFest2026Pages/development-for-new-raids", "GOFest2026Pages/tokyo-citywide-gameplay-map", "GOFest2026Pages/go-fest-2026-citywide-gameplay-maps", "Pages", "Pages/events--citysafari", "Pages/citysafari", "Pages/featured-in-person-events--citysafari", "GOWildArea2026Pages/global", "GOWildArea2026Pages/sendai", "MigratedNews", "GOWildArea2026Pages", "GOWildArea2026Pages/sendai--tickets", "GOWildArea2026Pages/sendai--faq", "GOWildArea2026Pages/sendai--experiences", "GOWildArea2026Pages/sendai--gameplay", "GOWildArea2026Pages/index", "GOWildArea2026Pages/mexico-city", "GOWildArea2026Pages/mexico-city--gameplay", "GOWildArea2026Pages/mexico-city--experiences", "GOWildArea2026Pages/mexico-city--faq", "GOWildArea2026Pages/mexico-city--tickets", "GOWildAreaPages/index", "GOWildAreaPages/global", "GOWildAreaPages/mexico-city--tickets", "GOWildAreaPages/mexico-city", "GOWildAreaPages/mexico-city--gameplay", "GOWildAreaPages/mexico-city--faq", "GOWildAreaPages/mexico-city--experiences", "GOWildAreaPages/sendai", "GOWildAreaPages/sendai--tickets", "GOWildAreaPages/sendai--gameplay", "GOWildAreaPages/sendai--experiences", "GOWildAreaPages/sendai--faq", "GOWildAreaPages", "GOWildAreaPages/test-additional-strings", "Pages/development-only-citysafari", "GOTour2027Pages", "GOTour2027Pages/global", "GOTour2027Pages/index", "GOTour2027Pages/losangeles--gameplay", "GOTour2027Pages/kaohsiung--gameplay", "GOTour2027Pages/losangeles--experiences", "GOTour2027Pages/kaohsiung--experiences", "GOTour2027Pages/losangeles--faq", "GOTour2026Pages", "GOTour2026Pages/index", "GOTour2026Pages/global", "GOTour2026Pages/losangeles--gameplay", "GOTour2026Pages/losangeles--experiences", "GOTour2026Pages/losangeles--faq", "GOTour2026Pages/kaohsiung--gameplay", "GOTour2026Pages/kaohsiung--experiences"]
+                    "tags": ["GOFest2026Pages/index", "GOFest2026Pages/chicago--gameplay", "GOFest2026Pages/copenhagen--gameplay", "GOFest2026Pages/development-phase-1", "GOFest2026Pages/global-new-2", "GOFest2026Pages/tokyo--gameplay", "GOFest2026Pages/tokyo--in-person-experiences", "GlobalModules", "GlobalModules/global-header", "GlobalModules/rachel-test", "GOFest2026Pages", "GOFest2026Pages/global", "GOFest2026Pages/development-for-new-raids", "GOFest2026Pages/tokyo-citywide-gameplay-map", "GOFest2026Pages/go-fest-2026-citywide-gameplay-maps", "Pages", "Pages/events--citysafari", "Pages/citysafari", "Pages/featured-in-person-events--citysafari", "GOWildArea2026Pages/global", "GOWildArea2026Pages/sendai", "MigratedNews", "GOWildArea2026Pages", "GOWildArea2026Pages/sendai--tickets", "GOWildArea2026Pages/sendai--faq", "GOWildArea2026Pages/sendai--experiences", "GOWildArea2026Pages/sendai--gameplay", "GOWildArea2026Pages/index", "GOWildArea2026Pages/mexico-city", "GOWildArea2026Pages/mexico-city--gameplay", "GOWildArea2026Pages/mexico-city--experiences", "GOWildArea2026Pages/mexico-city--faq", "GOWildArea2026Pages/mexico-city--tickets", "GOWildAreaPages/index", "GOWildAreaPages/global", "GOWildAreaPages/mexico-city--tickets", "GOWildAreaPages/mexico-city", "GOWildAreaPages/mexico-city--gameplay", "GOWildAreaPages/mexico-city--faq", "GOWildAreaPages/mexico-city--experiences", "GOWildAreaPages/sendai", "GOWildAreaPages/sendai--tickets", "GOWildAreaPages/sendai--gameplay", "GOWildAreaPages/sendai--experiences", "GOWildAreaPages/sendai--faq", "GOWildAreaPages", "GOWildAreaPages/test-additional-strings", "Pages/development-only-citysafari", "GOTour2027Pages", "GOTour2027Pages/global", "GOTour2027Pages/index", "GOTour2027Pages/losangeles--gameplay", "GOTour2027Pages/kaohsiung--gameplay", "GOTour2027Pages/losangeles--experiences", "GOTour2027Pages/kaohsiung--experiences", "GOTour2027Pages/losangeles--faq", "GOTour2026Pages", "GOTour2026Pages/index", "GOTour2026Pages/global", "GOTour2026Pages/losangeles--gameplay", "GOTour2026Pages/losangeles--experiences", "GOTour2026Pages/losangeles--faq", "GOTour2026Pages/kaohsiung--gameplay", "GOTour2026Pages/kaohsiung--experiences"],
+                    "de": "Ticket kaufen",
+                    "ru": "",
+                    "ko": "티켓 구매",
+                    "es_MX": "Comprar boletos",
+                    "it": "Acquista i biglietti",
+                    "id": "Beli tiket",
+                    "zh_Hant": "購買入場券",
+                    "tr": "Bilet alın"
                 },
                 "f4332dcdb33d6cd97324a18e2dca4d648525ffff": {
                     "en": "In-Person Tickets",
@@ -7576,9 +7576,9 @@ Message to minors: Please get the permission of your parent or guardian before p
             },
             "rootCmsHeaderLinks": {
                 "links": [{
-                    "label": "GO Wild Area",
-                    "url": "/gowildarea",
-                    "testId": "navbar-item.link-gowildarea",
+                    "label": "GO Tour",
+                    "url": "/gotour",
+                    "testId": "navbar-item.link-gotour",
                     "userFeatureId": "EVENTS"
                 }, {
                     "label": "News",
